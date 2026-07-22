@@ -10,14 +10,14 @@
   <img src="https://komarev.com/ghpvc/?username=diogoncalves&label=Profile%20Views&color=blue&style=flat-square" />
 </p>
 
-### Software Engineering Student @ ISEP
+### Junior Software Engineer @ ISEP
 
 I'm a **"Hybrid Engineer"** focused on transforming complex problems into executable plans. I don't limit myself to a single niche; whether I'm building scalable systems, complex architectures, or optimizing workflows, I prioritize efficiency, leadership, and high-performance delivery in any challenge I take on.
 
 ---
 
 ### 🛠️ About Me
-- 🎓 **Education:** Final year Software Engineering student at **ISEP** (Instituto Superior de Engenharia do Porto) with a GPA of 15/20.
+- 🎓 **Education:** Graduated on Software Engineering from **ISEP** (Instituto Superior de Engenharia do Porto) with a GPA of 15/20.
 - 🚀 **Experience:** Recently completed an internship at **XD Software** (XD Fusion Project), building event-driven architectures and marketing automation systems using **n8n**.
 - 🏗️ **Mindset:** My work ethic was forged in demanding environments, from academic excellence to seasonal work in **construction**, giving me unique resilience and problem-solving skills.
 - 🗣️ **Languages:** Portuguese (C2), English (B2), Spanish (A2). Currently expanding my linguistic repertoire to French and German.
